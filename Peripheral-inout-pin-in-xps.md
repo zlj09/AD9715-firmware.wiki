@@ -1,0 +1,1 @@
+https://forums.xilinx.com/t5/Embedded-Development-Tools/peripheral-inout-pin-in-xps/td-p/31399
