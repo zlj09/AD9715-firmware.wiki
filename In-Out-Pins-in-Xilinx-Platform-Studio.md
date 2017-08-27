@@ -1,0 +1,1 @@
+http://ee427plblabs.groups.et.byu.net/wiki/doku.php?id=implementing_in-out_pins_in_xilinx_sdk
